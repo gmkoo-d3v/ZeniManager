@@ -136,3 +136,20 @@ electron/icons/dmg-background.png
 
 # Electron cache
 .electron-builder-cache/
+
+# Local portfolio design iterations and comparison exports
+/docs/portfolio/drafts/
+/docs/portfolio/contribution-cover-*
+/docs/portfolio/contribution-infographic-2d.*
+/docs/portfolio/*comparison*
+/docs/portfolio/*-compare*
+/docs/portfolio/*-before-after.*
+/docs/portfolio/*-three-way.*
+/docs/portfolio/*-redesign.*
+/docs/portfolio/*-flat-icons.*
+/docs/portfolio/similarity-search-flow-cover-*
+!/docs/portfolio/similarity-search-flow-cover-v2-logo.png
+/docs/portfolio/troubleshooting-session-cover-*
+/docs/portfolio/troubleshooting-session-v[0-9]*
+/docs/portfolio/src/troubleshooting-session-v[0-9]*
+/output/screenshots/portfolio-*
